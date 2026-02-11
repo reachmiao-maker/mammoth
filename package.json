@@ -1,0 +1,11 @@
+{
+  "name": "mammoth-location-scraper",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape-carwash-addresses.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.55.0"
+  }
+}
